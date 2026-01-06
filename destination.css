@@ -1,0 +1,62 @@
+.destination{
+    height: 100%;
+    width: 100%;
+    background-color: slategray;
+}
+.destination .box1 {
+  height: 80vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.destination .box1 .inner-box1{
+    text-align: center;
+    
+}
+.destination .box1 .inner-box1 h2{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-style: italic;
+}
+.destination .box1 .inner-box2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    column-gap: 60px;
+    
+}
+.destination .box1 .inner-box2 .iinner-box1{
+    height: 65vh;
+    width: 21vw;
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background-color: black;
+}
+
+.destination .box1 .inner-box2 .iinner-box1 img{
+    height:50%;
+    width: 100%;
+    border-radius: 20px;
+    padding: 10px;
+}
+.destination .box1 .inner-box2 .iinner-box1 #one{
+    text-align: center;
+    color: whitesmoke;
+    font-size:17px;
+}
+.destination .box1 .inner-box2 .iinner-box1 #two{
+    text-align: center;
+    color: whitesmoke;
+    font-size:25px;
+}
+.destination .box1 .inner-box2 .iinner-box1 button{
+    padding: 5px 10px;
+}

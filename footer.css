@@ -1,0 +1,32 @@
+footer{
+    height: 15%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+footer .ft1 p{
+    color: whitesmoke;
+    font-size: 15px;
+}
+footer .ft2 {
+    display: flex;
+    justify-content: space-between;
+    column-gap: 30px;
+}
+footer .ft2 button{
+    background-color: black;
+    border-radius: 10px;
+    border-color: aliceblue;
+    color: aliceblue;
+    padding: 5px 10px;
+}
+footer .ft2 button:hover{
+  border: 2px solid white;
+  background-color: white;
+  color:black;
+  transition: all 0.6s ease;
+}
